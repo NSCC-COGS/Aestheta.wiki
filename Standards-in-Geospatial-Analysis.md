@@ -1,0 +1,1 @@
+`Consider some existing classification standards and perhaps attempt to design our own. Examine what NGO and other entities exist with regard to international standards (such as ISO) which may relate to interfacing real world data across time and space.`
