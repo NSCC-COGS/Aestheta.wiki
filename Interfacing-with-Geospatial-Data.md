@@ -1,0 +1,1 @@
+`Discussion on technical hurdles on dealing with geospatial data specifically in a machine learning context if possible. Problems with UTM, 32 bit data, scaling data, resampling, etc.. `
