@@ -14,6 +14,12 @@ This is very much a working document, stay tuned!
 1. https://desktop.github.com/
 1. https://www.tensorflow.org/install/pip
 
+**machine learning libraries in python**
+
+1. https://scikit-learn.org/
+1. https://www.tensorflow.org/
+1. https://docs.opencv.org/
+
 ***
 
 **link dump:**
@@ -21,4 +27,3 @@ This is very much a working document, stay tuned!
 * https://github.com/NVlabs/SPADE 
 * https://developer.nvidia.com/deep-learning-software
 * https://www.nvidia.com/en-us/research/ai-playground/
-* https://docs.opencv.org/
