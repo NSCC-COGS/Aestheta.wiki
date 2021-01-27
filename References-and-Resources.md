@@ -3,15 +3,21 @@ This is very much a working document, stay tuned!
 
 ***
 
-**getting started**
+**getting started online**
 
-https://www.python.org/
+1. https://colab.research.google.com
+
+**getting started on your local machine**
+
+1. https://www.python.org/
+1. https://desktop.github.com/
+1. https://www.tensorflow.org/install/pip
 
 ***
 
 **link dump:**
 
-https://github.com/NVlabs/SPADE 
-https://developer.nvidia.com/deep-learning-software
-https://www.nvidia.com/en-us/research/ai-playground/
-https://docs.opencv.org/
+* https://github.com/NVlabs/SPADE 
+* https://developer.nvidia.com/deep-learning-software
+* https://www.nvidia.com/en-us/research/ai-playground/
+* https://docs.opencv.org/
