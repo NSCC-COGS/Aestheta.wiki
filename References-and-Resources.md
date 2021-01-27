@@ -10,6 +10,7 @@ This is very much a working document, stay tuned!
 **getting started on your local machine**
 
 1. https://www.python.org/
+1. https://code.visualstudio.com/
 1. https://desktop.github.com/
 1. https://www.tensorflow.org/install/pip
 
