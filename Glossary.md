@@ -1,0 +1,1 @@
+A list of terms frequent to machine learning, image analytics, and geospatial data.
