@@ -1,6 +1,16 @@
 A list of terms frequent to machine learning, image analytics, and geospatial data.
 
+Parallel computing
+
+Png
+
+Gif
+
+Jpeg
+
 Tiff
+
+Compression
 
 Matrix
 
