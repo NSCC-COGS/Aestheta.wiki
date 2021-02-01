@@ -158,3 +158,9 @@ overfitting
 
 Validation
 
+Decision Tree
+
+Stump
+
+Gini Index
+
