@@ -40,6 +40,8 @@ Generalization
 
 Convolution
 
+Kernel
+
 Determinant 
 
 Dot Product
