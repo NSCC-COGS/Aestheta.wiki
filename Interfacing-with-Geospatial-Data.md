@@ -5,3 +5,4 @@
 * https://epsg.org/home.html
 * https://proj.org/
 * https://pypi.org/project/pyproj/
+* http://epsg.io/map#srs=4326&x=-63.343505&y=45.359865&z=7&layer=streets
