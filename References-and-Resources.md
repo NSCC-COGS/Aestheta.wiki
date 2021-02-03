@@ -24,13 +24,10 @@ This is very much a working document, stay tuned!
 
 ** Great Youtube Resources **
 
-https://www.youtube.com/watch?v=YrHlHbtiSM0&ab_channel=MITOpenCourseWare
-
-https://www.youtube.com/user/joshstarmer
-
-https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw
-
-https://www.youtube.com/user/Computerphile
+* https://www.youtube.com/watch?v=YrHlHbtiSM0&ab_channel=MITOpenCourseWare
+* https://www.youtube.com/user/joshstarmer
+* https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw
+* https://www.youtube.com/user/Computerphile
 
 **link dump:**
 
