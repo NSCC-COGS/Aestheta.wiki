@@ -164,3 +164,6 @@ Stump
 
 Gini Index
 
+**External:**
+*http://casual-effects.blogspot.com/2016/03/computational-graphics-pronunciation.html
+
