@@ -36,6 +36,7 @@ This is very much a working document, stay tuned!
 
 **link dump:**
 
+* https://github.com/giswqs/qgis-earthengine-examples
 * https://github.com/NVlabs/SPADE 
 * https://developer.nvidia.com/deep-learning-software
 * https://www.nvidia.com/en-us/research/ai-playground/
