@@ -5,4 +5,3 @@
 * https://startupill.com/the-top-30-geo-spatial-startups-to-watch-out-for-in-2021/
 * https://www.globalforestwatch.org/
 * https://www.isric.org/explore/soilgrids
-* https://www.planet.com/
