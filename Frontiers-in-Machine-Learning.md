@@ -3,4 +3,3 @@
 * https://kelvins.esa.int/proba-v-super-resolution/home/
 * https://openai.com/blog/dall-e/
 * http://www.cvlibs.net/datasets/kitti/eval_object.php?obj_benchmark=3d
-* https://aihub.cloud.google.com/
