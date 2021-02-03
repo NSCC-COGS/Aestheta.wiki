@@ -29,6 +29,9 @@ This is very much a working document, stay tuned!
 * https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw
 * https://www.youtube.com/user/Computerphile
 
+**Great Relevant Gits:**
+* https://github.com/bigmb/Unet-Segmentation-Pytorch-Nest-of-Unets
+
 **link dump:**
 
 * https://github.com/NVlabs/SPADE 
