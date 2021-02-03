@@ -43,4 +43,5 @@ This is very much a working document, stay tuned!
 * https://github.com/mdmeadows/DSM-to-DTM
 * https://developers.arcgis.com/
 * https://www.deeplearningbook.org/
+* https://aihub.cloud.google.com/
 
