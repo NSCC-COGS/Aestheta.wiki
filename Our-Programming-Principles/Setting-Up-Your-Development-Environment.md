@@ -2,8 +2,8 @@ Setting Up Your Development Environment
 
 Version Control with Git
 
-Whether developing software or writing documentation as part of a team, the process can benefit from using a version control system.
-After [registering](https://github.com) for a GitHub account the next step is to download and install the version control system [Git](https://git-scm.com).
+- Whether developing software or writing documentation as part of a team, the process can benefit from using a version control system.
+- After [registering](https://github.com) for a GitHub account the next step is to download and install the version control system [Git](https://git-scm.com).
 
 - Navigate to the [Git](https:git-scm.com) website.  
 ![Git website](./images/git/git-website.png)
